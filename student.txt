@@ -4,4 +4,6 @@ sankara science and commerce collage
 git session
 monika
 pro max 2.0
-pro max 3.0
+pro max 3.0git remote add origin https://github.com/harivarathanzzz3232-spec/new-folderproject-2.0.git
+git branch -M main
+git push -u origin main
